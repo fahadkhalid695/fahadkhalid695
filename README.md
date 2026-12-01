@@ -1,217 +1,77 @@
-<!-- ═══════════════════════  HERO  ═══════════════════════ -->
 <p align="center">
-  <img src="https://github.com/fahadkhalid695/fahadkhalid695/raw/main/Profile1.png" width="160" alt="Fahad Khalid" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=900&color=35D0BA&center=true&vCenter=true&width=780&lines=Fahad+Khalid+%7C+Computer+Science+Undergrad;Building+AI+%C2%B7+Cloud+%C2%B7+Data+%C2%B7+Security;Turning+ideas+into+useful+software" alt="Typing introduction" />
 </p>
 
 <h1 align="center">Fahad Khalid</h1>
+<p align="center"><b>AI/ML · Cloud Engineering · Cybersecurity · Product Development</b></p>
+<p align="center">Lahore, Pakistan · BSc Computer Science, expected 2027</p>
 
 <p align="center">
-  <b>CS Undergrad · AI/ML · Cloud · Cybersecurity / CTF</b>
+  <a href="mailto:fahadkhalid695@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/fahad-khalid-aa674430a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://tech-portfolio-web.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/fahadkhalid695"><img src="https://img.shields.io/github/followers/fahadkhalid695?style=for-the-badge&logo=github&label=Follow&color=181717" alt="GitHub followers" /></a>
 </p>
 
-<p align="center">
-  <a href="mailto:fahadkhalid695@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/fahad-khalid-aa674430a">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://tech-portfolio-web.vercel.app/">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://github.com/fahadkhalid695/fahadkhalid695/blob/main/resume/Fahad Khalid Resume.pdf">
-    <img alt="Resume" src="https://img.shields.io/badge/Resume-View%20Online-critical?style=for-the-badge&logo=readme&logoColor=white" />
-  </a>
-  <a href="https://devpost.com/fahadkhalid695">
-    <img alt="Devpost" src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fahadkhalid695&style=flat-square&color=6366f1" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/fahadkhalid695?style=flat-square&label=Followers&color=6366f1" alt="GitHub Followers" />
-</p>
-
-<p align="center">
-  <i>"The future belongs to those who believe in the beauty of their dreams." — Eleanor Roosevelt</i>
-</p>
-
----
-
-## 👋 About Me
-
-- 🎓 **BS Computer Science** @ Punjab College Muridke (2023–2027) · CGPA **3.38 / 4.0**
-- 💡 Focused on **AI/ML**, **Cloud Computing**, and **Cybersecurity**
-- ☁️ **AWS Cloud Club Captain** — built & led a student cloud community
-- 🔐 Practicing **ethical hacking** & solving **CTF** challenges
-- 🏆 Hackathon competitor · national coding contests · open-source contributor
-- 📍 Lahore, Pakistan
-
----
-
-## 📄 Resume Highlights
-
-> 📥 **[View Full Resume →](https://github.com/fahadkhalid695/fahadkhalid695/blob/main/resume/Fahad-Khalid-Resume.md)**
-
-| Area | Highlights |
-|---|---|
-| 🏅 **Competitions** | Kaspersky CTF 2025 · Top 50 Ignite · Bolt · Kiro · Innovista Agentic AI |
-| ☁️ **Cloud** | AWS Cloud Club Captain · Certified in AWS, GCP, Azure |
-| 🤖 **AI Projects** | EcoGuard Pro · Frontline Worker Support AI · Quizzy · Business Automation |
-| 🎓 **Education** | BS CS 2023–2027 · CGPA 3.38 · DSA · InfoSec · DBMS |
-| 🛡️ **Security** | Kaspersky CTF 80th (Turkey & Middle East) · TryHackMe · Cisco NetTech |
-
----
-
-## 🧰 Tech Stack
-
-### Languages & Core
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-
-### AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
-### Web & Data
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
-
-### Security & CTF
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Ethical%20Hacker-blueviolet?style=flat)
-![CTF](https://img.shields.io/badge/CTF-Active%20Competitor-red?style=flat)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Tech | Description |
-|---|---|---|
-| [**EcoGuard Pro**](https://github.com/fahadkhalid695/EcoGuard) | Python · ML · Cloud | AI-powered environmental monitoring — air, water & noise analysis with IoT sensor integration |
-| **Frontline Worker Support AI** | Python · Rule-Based AI · GCP | Multi-agent emergency coordination system with smart routing & cloud deployment |
-| [**Business Task Automation**](https://github.com/fahadkhalid695/Business-task-automation) | Python · LLMs · Microservices | AI-powered workflow automation platform with sentiment analysis & text classification |
-| **Quizzy** | Python · AI · Backend | Dynamic AI quiz generation with auto-evaluation & classroom management |
-| [**Tech Portfolio Web**](https://github.com/fahadkhalid695/Tech-Portfolio-Web) | React · Vercel | [🌐 Live](https://tech-portfolio-web.vercel.app/) — Personal portfolio to showcase projects & achievements |
-| **Titanic Survival Prediction** | Python · Scikit-learn | Logistic Regression model with ~80% accuracy; full feature engineering pipeline |
-
----
-
-## 🏅 Competitions & Hackathons
-
-| Competition | Result |
-|---|---|
-| 🔐 **Kaspersky CTF 2025** | **80th place** — Turkey & Middle East Regional League |
-| 💻 **Ignite Coding Competition** | **Top 50** — National Online Phase |
-| ⚡ **Bolt Hackathon** | Built *EcoGuard Pro* solo; praised by professor for superior usability |
-| 🤖 **Kiro Vibe Coding Hackathon** | Solo — full-stack AI automation platform (React + Python + Docker + K8s) |
-| 🧠 **Innovista National Agentic AI Hackathon** | Solo — live stage demo of *Frontline Worker Support AI* |
-
----
-
-## 🎓 Certifications
-
-![AWS](https://img.shields.io/badge/AWS-Cloud%20Foundations-FF9900?style=flat&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-Cloud%20Security-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Microsoft](https://img.shields.io/badge/Microsoft-Copilot%20App%20Dev-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-Gemini%20App%20Dev-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-Network%20Technician-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-Presecurity-212C42?style=flat&logo=tryhackme&logoColor=white)
-![Innovista](https://img.shields.io/badge/Innovista-Cybersecurity%20Fundamentals-blueviolet?style=flat)
-![Innovista](https://img.shields.io/badge/Innovista-Python%20Programming-blueviolet?style=flat)
-![Udemy](https://img.shields.io/badge/Udemy-HELM%20Kubernetes-EC5252?style=flat&logo=udemy&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fahadkhalid695&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=86400" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=fahadkhalid695&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadkhalid695&layout=compact&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="Top Languages" />
-</p>
-
----
-
-## 🗺️ Career Timeline
-
-```
-Nov 2023  ──▶  Started BS Computer Science @ Punjab College Muridke
-              └─ Founded AWS Cloud Club
-2024      ──▶  CS Teacher @ Parasole Academy
-              └─ Built EcoGuard Pro (Bolt Hackathon)
-2025      ──▶  Kaspersky CTF 2025 (80th · Turkey & ME Region)
-              └─ Top 50 · Ignite Coding Competition
-              └─ Kiro Vibe Coding Hackathon
-              └─ Innovista National Agentic AI Hackathon
-2026–27   ──▶  Final-year projects · internships · graduation
-              └─ Goal: AI/Cloud Engineering role or grad school
+```text
+┌─ fahad@github ───────────────────────────────────────────────┐
+│  $ whoami                                                    │
+│  AI + cloud builder | student community leader | CTF player  │
+│  $ currently                                                 │
+│  Learning, shipping projects, and helping others build       │
+└──────────────────────────────────────────────────────────────┘
 ```
 
----
+## About
 
-## 🌟 Now · Next · Dream
+I’m a Computer Science undergraduate at Punjab College Muridke (2023–2027), interested in building practical software with AI, cloud services, and data. My projects explore environmental monitoring, emergency-response coordination, education, and workflow automation.
 
-### 🔭 Now
-- Deepening expertise in **Agentic AI** and **multi-agent systems**
-- Sharpening CTF skills across web exploitation, reverse engineering & forensics
-- Building polished, portfolio-grade full-stack AI products
+- **Microsoft Student Ambassador** — sharing practical AI, cloud, and developer learning with students.
+- **AWS Student Builder Group Leader** — organizing hands-on workshops and supporting student projects.
+- **Former Computer Science Teacher** — taught programming and computational thinking at Parasole Academy.
+- **Competition highlights:** 80th in the Kaspersky CTF Turkey & Middle East Regional League; Top 100 in the Ignite national coding competition.
 
-### 🧪 Next
-- Publish **CTF writeups** and a public **security lab** repository
-- Contribute to major open-source AI/Cloud projects
-- Ship **2 production-ready AI applications** with full documentation
+## Featured projects
 
-### 💫 Dream
-> Build technology that makes critical services — healthcare, emergency response, environmental safety — smarter, faster, and accessible to everyone.
+| Project | What it does |
+| --- | --- |
+| [**EcoGuard Pro**](https://github.com/fahadkhalid695/EcoGuard) | AI environmental monitoring concept for air, water, and noise data, with predictive insights and IoT integration. |
+| [**Frontline Worker Support AI**](https://github.com/fahadkhalid695/frontline-ai-hackathon) | Multi-agent emergency-response prototype with intelligent routing, Google Cloud Functions, and Firestore. |
+| [**Business Task Automation**](https://github.com/fahadkhalid695/Business-task-automation) | LLM-enabled workflow automation with microservices, sentiment analysis, and text classification. |
+| [**Quizzy**](https://github.com/fahadkhalid695/Quizzy) | Quiz and test system for assessment, reporting, and classroom management. |
+| [**Titanic Survival Analysis**](https://github.com/fahadkhalid695/Titanic-Survival-Analysis) | Logistic Regression workflow with preprocessing, feature engineering, and roughly 80% model accuracy. |
+| [**Cafe Sales Analysis**](https://github.com/fahadkhalid695/Cafe-Sales-Analysis) | Exploratory analysis and visualizations to identify sales trends and top-performing products. |
 
----
+## Toolkit
 
-## 🤝 Open to Collaboration
+**AI & data:** Python, TensorFlow, PyTorch, scikit-learn, LLM integration, Pandas, Matplotlib  
+**Cloud & infrastructure:** AWS, Google Cloud, Azure, Docker, Kubernetes, Linux  
+**Development:** C++, React, Node.js, Git, GitHub  
+**Security:** Web security, digital forensics, CTF challenges
 
-I'm actively looking for collaborators on:
+## Highlights
 
-- 🤖 **AI / ML research projects** — NLP, computer vision, agentic systems
-- ☁️ **Cloud-native applications** — serverless, microservices, distributed systems
-- 🛡️ **Cybersecurity tools** — defensive tooling, CTF frameworks, automation
-- 📊 **Data science projects** — impactful analysis, real-world datasets
+- **Hackathons:** Bolt Hackathon (EcoGuard Pro), Kiro Vibe Coding Hackathon (workflow automation), Innovista National Agentic AI Hackathon (Frontline Worker Support AI).
+- **Certifications:** AWS Cloud Foundations; Google Cloud Basic Cloud Security and Gemini for App Development; Microsoft App Development using Copilot; Cisco Network Technician Career Pathway; TryHackMe Presecurity; Innovista Cybersecurity Fundamentals and Python Programming; Helm Kubernetes Packaging Manager.
+- **Education:** BSc Computer Science, Punjab College Muridke · expected November 2027 · CGPA 3.38.
 
-**Got an idea?** Reach out — I'd love to build something meaningful together!
+## GitHub, live
 
----
-
-## 📫 Connect with Me
-
-<p align="center">
-  <a href="mailto:fahadkhalid695@gmail.com"><img src="https://img.shields.io/badge/Email-fahadkhalid695%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/fahad-khalid-aa674430a"><img src="https://img.shields.io/badge/LinkedIn-fahad--khalid-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/fahadkhalid695"><img src="https://img.shields.io/badge/GitHub-fahadkhalid695-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://tech-portfolio-web.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-tech--portfolio--web-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://devpost.com/fahadkhalid695"><img src="https://img.shields.io/badge/Devpost-fahadkhalid695-003E54?style=flat&logo=devpost&logoColor=white" alt="Devpost" /></a>
-</p>
-
-<p align="center">📍 Lahore, Pakistan</p>
-
----
+These cards load from GitHub-connected stats services, so repository and contribution figures refresh automatically instead of being hard-coded here.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%2FML-Enthusiast-ff69b4?style=flat" alt="AI/ML Enthusiast" />
-  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20GCP%20%7C%20Azure-orange?style=flat" alt="Cloud" />
-  <img src="https://img.shields.io/badge/CTF-Active%20Competitor-blueviolet?style=flat" alt="CTF Competitor" />
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor-brightgreen?style=flat" alt="Open Source" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fahadkhalid695&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats and contributions" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=fahadkhalid695&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadkhalid695&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used public repository languages" />
+</p>
+<p align="center">
+  <a href="https://github.com/fahadkhalid695?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadkhalid695&repo=EcoGuard&theme=tokyonight&hide_border=true" alt="EcoGuard repository" /></a>
+  <a href="https://github.com/fahadkhalid695?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadkhalid695&repo=Business-task-automation&theme=tokyonight&hide_border=true" alt="Business Task Automation repository" /></a>
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fahadkhalid695&theme=tokyo-night&hide_border=true&area=true" alt="Recent GitHub contribution activity graph" />
+</p>
+
+<p align="center"><i>Building useful things, learning in public, and sharing what I learn.</i></p>
