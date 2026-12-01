@@ -22,12 +22,17 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=1400&pause=450&color=35D0BA&center=true&vCenter=true&width=780&height=100&lines=%5B%3E-------------------%5D+BOOTING+AI+LAB;%5B%3D%3D%3D%3D%3E---------------%5D+CONNECTING+CLOUD;%5B%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3E---------%5D+BUILDING+SYSTEMS;%5B%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3E%5D+READY+TO+SHIP" alt="Animated ASCII terminal status" />
+</p>
+
 ## About
 
 I’m a Computer Science undergraduate at Punjab College Muridke (2023–2027), interested in building practical software with AI, cloud services, and data. My projects explore environmental monitoring, emergency-response coordination, education, and workflow automation.
 
 - **Microsoft Student Ambassador** — sharing practical AI, cloud, and developer learning with students.
 - **AWS Student Builder Group Leader** — organizing hands-on workshops and supporting student projects.
+- **Cloud Native Muridke Organizer** — organizing local cloud-native community activities and learning opportunities.
 - **Former Computer Science Teacher** — taught programming and computational thinking at Parasole Academy.
 - **Competition highlights:** 80th in the Kaspersky CTF Turkey & Middle East Regional League; Top 100 in the Ignite national coding competition.
 
@@ -57,21 +62,16 @@ I’m a Computer Science undergraduate at Punjab College Muridke (2023–2027), 
 
 ## GitHub, live
 
-These cards load from GitHub-connected stats services, so repository and contribution figures refresh automatically instead of being hard-coded here.
+Removed the unavailable stats and activity-graph cards. These live badges use GitHub/Shields data, and the streak card uses the working streak service; use the contribution link for GitHub’s own current activity calendar.
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fahadkhalid695&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats and contributions" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffahadkhalid695&query=%24.public_repos&label=Public%20repos&color=35D0BA&style=for-the-badge" alt="Public repository count" />
+  <img src="https://img.shields.io/github/followers/fahadkhalid695?style=for-the-badge&label=Followers&color=6366f1" alt="GitHub followers" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dfahadkhalid695%26style%3Dflat-square%26color%3D6366f1&style=for-the-badge&label=Profile%20views" alt="Profile views" />
+</p>
+<p align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=fahadkhalid695&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadkhalid695&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used public repository languages" />
-</p>
-<p align="center">
-  <a href="https://github.com/fahadkhalid695?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadkhalid695&repo=EcoGuard&theme=tokyonight&hide_border=true" alt="EcoGuard repository" /></a>
-  <a href="https://github.com/fahadkhalid695?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fahadkhalid695&repo=Business-task-automation&theme=tokyonight&hide_border=true" alt="Business Task Automation repository" /></a>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fahadkhalid695&theme=tokyo-night&hide_border=true&area=true" alt="Recent GitHub contribution activity graph" />
-</p>
+<p align="center"><a href="https://github.com/users/fahadkhalid695/contributions">Open my current GitHub contribution calendar →</a></p>
 
 <p align="center"><i>Building useful things, learning in public, and sharing what I learn.</i></p>
