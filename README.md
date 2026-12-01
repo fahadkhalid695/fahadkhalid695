@@ -67,7 +67,7 @@ Removed the unavailable stats and activity-graph cards. These live badges use Gi
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffahadkhalid695&query=%24.public_repos&label=Public%20repos&color=35D0BA&style=for-the-badge" alt="Public repository count" />
   <img src="https://img.shields.io/github/followers/fahadkhalid695?style=for-the-badge&label=Followers&color=6366f1" alt="GitHub followers" />
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dfahadkhalid695%26style%3Dflat-square%26color%3D6366f1&style=for-the-badge&label=Profile%20views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=fahadkhalid695&style=for-the-badge&color=6366f1" alt="Profile views" />
 </p>
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=fahadkhalid695&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
